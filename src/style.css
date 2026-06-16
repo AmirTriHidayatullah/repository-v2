@@ -1,0 +1,281 @@
+h1,
+p {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen,
+    Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+*:focus-visible {
+  outline: 2px solid #00d4b4;
+  outline-offset: 2px;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+  outline: 2px solid #00d4b4;
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+/* High contrast mode support */
+@media (prefers-contrast: more) {
+  * {
+    outline-width: 3px !important;
+  }
+
+  :focus-visible {
+    outline-width: 3px !important;
+  }
+}
+
+/* ════════════════════════════════════════════════════════════════════════════ */
+/* REDUCED MOTION SUPPORT */
+/* ════════════════════════════════════════════════════════════════════════════ */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* ════════════════════════════════════════════════════════════════════════════ */
+/* DARK MODE SUPPORT */
+/* ════════════════════════════════════════════════════════════════════════════ */
+
+@media (prefers-color-scheme: dark) {
+  body {
+    background: #080d1a;
+    color: #fff;
+  }
+}
+
+@media (prefers-color-scheme: light) {
+  body {
+    background: #f5f5f5;
+    color: #000;
+  }
+}
+
+/* ════════════════════════════════════════════════════════════════════════════ */
+/* SKIP TO MAIN CONTENT LINK */
+/* ════════════════════════════════════════════════════════════════════════════ */
+
+.skip-to-main {
+  position: absolute;
+  top: -40px;
+  left: 0;
+  background: #00d4b4;
+  color: #080d1a;
+  padding: 8px 16px;
+  text-decoration: none;
+  z-index: 100;
+  border-radius: 0 0 4px 0;
+}
+
+.skip-to-main:focus {
+  top: 0;
+}
+
+/* ════════════════════════════════════════════════════════════════════════════ */
+/* SCREEN READER ONLY */
+/* ════════════════════════════════════════════════════════════════════════════ */
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+}
+
+/* ════════════════════════════════════════════════════════════════════════════ */
+/* FORM ACCESSIBILITY */
+/* ════════════════════════════════════════════════════════════════════════════ */
+
+label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+input[aria-invalid="true"],
+textarea[aria-invalid="true"],
+select[aria-invalid="true"] {
+  border-color: #f87171;
+}
+
+/* ════════════════════════════════════════════════════════════════════════════ */
+/* LINK STYLING */
+/* ════════════════════════════════════════════════════════════════════════════ */
+
+a {
+  outline-offset: 2px;
+}
+
+a:visited {
+  color: #a78bfa;
+}
+
+/* ════════════════════════════════════════════════════════════════════════════ */
+/* BUTTON STYLING */
+/* ════════════════════════════════════════════════════════════════════════════ */
+
+button {
+  cursor: pointer;
+  border: none;
+  font-family: inherit;
+  font-size: inherit;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+button:disabled:hover {
+  background-color: inherit;
+}
+
+/* ════════════════════════════════════════════════════════════════════════════ */
+/* ARIA-BUSY LOADING STATE */
+/* ════════════════════════════════════════════════════════════════════════════ */
+
+[aria-busy="true"] {
+  opacity: 0.6;
+  pointer-events: none;
+}
+
+/* ════════════════════════════════════════════════════════════════════════════ */
+/* MOBILE MENU ACCESSIBILITY */
+/* ════════════════════════════════════════════════════════════════════════════ */
+
+nav[role="navigation"] a:focus-visible {
+  background-color: rgba(0, 212, 180, 0.1);
+}
+
+/* ════════════════════════════════════════════════════════════════════════════ */
+/* ACCORDION ACCESSIBILITY */
+/* ════════════════════════════════════════════════════════════════════════════ */
+
+[role="button"][aria-expanded]:hover {
+  background-color: rgba(255, 255, 255, 0.05);
+}
+
+[role="button"][aria-expanded]:focus-visible {
+  outline: 2px solid #00d4b4;
+}
+
+/* ════════════════════════════════════════════════════════════════════════════ */
+/* ALERT & ERROR MESSAGES */
+/* ════════════════════════════════════════════════════════════════════════════ */
+
+[role="alert"] {
+  background-color: rgba(248, 113, 113, 0.1);
+  border-left: 4px solid #f87171;
+  padding: 12px;
+  border-radius: 4px;
+  color: #f87171;
+  margin-top: 8px;
+}
+
+/* ════════════════════════════════════════════════════════════════════════════ */
+/* CAROUSEL/SLIDER ACCESSIBILITY */
+/* ════════════════════════════════════════════════════════════════════════════ */
+
+[role="tablist"] {
+  display: flex;
+  gap: 8px;
+  border-bottom: 2px solid rgba(255, 255, 255, 0.1);
+}
+
+[role="tab"] {
+  padding: 12px 16px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: rgba(255, 255, 255, 0.6);
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+[role="tab"][aria-selected="true"] {
+  color: #00d4b4;
+  border-bottom: 2px solid #00d4b4;
+  margin-bottom: -2px;
+}
+
+[role="tab"]:focus-visible {
+  outline: 2px solid #00d4b4;
+  outline-offset: -2px;
+}
+
+/* ════════════════════════════════════════════════════════════════════════════ */
+/* DIALOG/MODAL ACCESSIBILITY */
+/* ════════════════════════════════════════════════════════════════════════════ */
+
+[role="dialog"] {
+  background: #0c1220;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 16px;
+  padding: 32px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+}
+
+[role="dialog"] button:first-of-type:focus-visible {
+  outline: 2px solid #00d4b4;
+}
+
+/* ════════════════════════════════════════════════════════════════════════════ */
+/* TOOLTIP ACCESSIBILITY */
+/* ════════════════════════════════════════════════════════════════════════════ */
+
+[role="tooltip"] {
+  background: rgba(0, 0, 0, 0.9);
+  color: #fff;
+  padding: 8px 12px;
+  border-radius: 4px;
+  font-size: 0.875rem;
+  z-index: 1000;
+  white-space: nowrap;
+}
+
+/* ════════════════════════════════════════════════════════════════════════════ */
+/* CHECKBOX & RADIO ACCESSIBILITY */
+/* ════════════════════════════════════════════════════════════════════════════ */
+
+input[type="checkbox"]:focus-visible,
+input[type="radio"]:focus-visible {
+  outline: 2px solid #00d4b4;
+  outline-offset: 2px;
+}
+
+input[type="checkbox"],
+input[type="radio"] {
+  margin-right: 8px;
+  cursor: pointer;
+}
+
+/* ════════════════════════════════════════════════════════════════════════════ */
+/* IMAGE LOADING STATE */
+/* ════════════════════════════════════════════════════════════════════════════ */
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+/* Placeholder untuk image yang sedang loading */
+img[loading="lazy"] {
+  background-color: rgba(255, 255, 255, 0.05);
+}
